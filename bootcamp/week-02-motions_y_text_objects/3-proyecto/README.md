@@ -1,5 +1,11 @@
 # 🎯 Proyecto Semana 02: Refactoriza un Archivo de Configuración
 
+<!-- uso-ia:inicio -->
+> [!IMPORTANT]
+> **Declara el uso de IA.** Tu entrega incluye un archivo `USO-IA.md`, también si no usaste IA. Sin él
+> no se evalúa. Copia la [plantilla](../../../docs/plantillas/USO-IA.md) y lee la [política de uso de IA](../../../docs/uso-de-ia.md).
+<!-- uso-ia:fin -->
+
 ## 📋 Descripción
 
 En este proyecto integrador, refactorizarás un archivo de configuración real (TOML o YAML) usando exclusivamente operadores combinados con text objects y motions avanzados. Documentarás cada comando usado y explicarás la "frase Vim" detrás de cada acción.

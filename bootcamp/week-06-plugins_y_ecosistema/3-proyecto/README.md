@@ -1,5 +1,11 @@
 # 🎯 Proyecto Semana 06: Starter Kit de Plugins Modular
 
+<!-- uso-ia:inicio -->
+> [!IMPORTANT]
+> **Declara el uso de IA.** Tu entrega incluye un archivo `USO-IA.md`, también si no usaste IA. Sin él
+> no se evalúa. Copia la [plantilla](../../../docs/plantillas/USO-IA.md) y lee la [política de uso de IA](../../../docs/uso-de-ia.md).
+<!-- uso-ia:fin -->
+
 ## 📋 Descripción
 
 Crearás un "starter kit" de plugins para desarrollo con lazy.nvim, organizado modularmente en archivos por categoría. El resultado será tu configuración real de Neovim lista para desarrollo profesional.

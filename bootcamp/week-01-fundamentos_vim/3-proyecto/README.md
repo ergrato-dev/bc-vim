@@ -1,5 +1,11 @@
 # 🎯 Proyecto Semana 01: Tu Primer Init.lua
 
+<!-- uso-ia:inicio -->
+> [!IMPORTANT]
+> **Declara el uso de IA.** Tu entrega incluye un archivo `USO-IA.md`, también si no usaste IA. Sin él
+> no se evalúa. Copia la [plantilla](../../../docs/plantillas/USO-IA.md) y lee la [política de uso de IA](../../../docs/uso-de-ia.md).
+<!-- uso-ia:fin -->
+
 ## 📋 Descripción
 
 En este proyecto integrador, crearás tu primer archivo de configuración de Neovim (`init.lua`) completamente funcional, aplicando todos los conceptos aprendidos en la semana:

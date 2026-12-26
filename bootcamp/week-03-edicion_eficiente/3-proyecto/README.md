@@ -1,5 +1,11 @@
 # 🎯 Proyecto Semana 03: Transforma Datos Crudos en un Reporte Markdown
 
+<!-- uso-ia:inicio -->
+> [!IMPORTANT]
+> **Declara el uso de IA.** Tu entrega incluye un archivo `USO-IA.md`, también si no usaste IA. Sin él
+> no se evalúa. Copia la [plantilla](../../../docs/plantillas/USO-IA.md) y lee la [política de uso de IA](../../../docs/uso-de-ia.md).
+<!-- uso-ia:fin -->
+
 ## 📋 Descripción
 
 En este proyecto integrador, transformarás un archivo de datos sin procesar (CSV con datos de ventas) en un reporte markdown profesional formateado. Usarás exclusivamente técnicas de esta semana: Visual block, `.` (dot), `:s`/`:%s`, `:g`, `:r !` y marcas.
